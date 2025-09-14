@@ -1,0 +1,13 @@
+name: ci-noop
+
+on:
+  workflow_dispatch:
+
+jobs:
+  noop:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Repo checkout
+        uses: actions/checkout@v4
+      - name: Print tree
+        run: ls -R
